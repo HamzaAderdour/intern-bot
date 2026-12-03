@@ -1,0 +1,49 @@
+{
+  "contact": {
+    "name": "Example Candidate",
+    "location": "Example City",
+    "phone": "",
+    "email": "",
+    "gmail_account_email": "",
+    "links": {
+      "linkedin": "",
+      "github": ""
+    }
+  },
+  "education": [
+    {
+      "id": "education-1",
+      "degree": "Example degree",
+      "institution": "Example university",
+      "dates": "Example dates",
+      "details": ["Relevant coursework"]
+    }
+  ],
+  "certifications": [],
+  "skills": {
+    "Programming": ["Python", "SQL"]
+  },
+  "experience": [
+    {
+      "id": "experience-1",
+      "role": "Example intern",
+      "organization": "Example organization",
+      "dates": "Example dates",
+      "bullets": ["Built a small internal data report."]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Example data project",
+      "skills": ["Python", "SQL"],
+      "bullets": ["Cleaned and summarized a sample dataset."]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Example proficiency"
+    }
+  ]
+}

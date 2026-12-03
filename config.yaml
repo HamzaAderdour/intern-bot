@@ -1,0 +1,50 @@
+target_titles:
+  - stage data
+  - PFE data
+  - data engineer
+  - data scientist
+  - Anaplan
+locations:
+  Morocco:
+    - Casablanca
+    - Rabat
+    - Skhirat
+    - Mohammedia
+  France:
+    - Paris / Île-de-France
+    - Rennes
+    - Lyon
+    - Bron
+    - Orléans
+    - Bordeaux
+    - Clermont-Ferrand
+    - Aurillac
+internship:
+  duration_months: 6
+  start_months: ["2027-01", "2027-02"]
+  work_modes: [on-site, hybrid, remote]
+sites: [linkedin, indeed, glassdoor]
+hours_old: 72
+fetch_limit: 100
+score_limit: 18
+min_score: 7
+excluded_keywords:
+  - senior
+  - confirmé
+  - principal engineer
+  - staff engineer
+  - head of
+gemini:
+  scoring_model: gemini-3.5-flash-lite
+  outreach_model: gemini-3.8-flash
+resumes:
+  data_engineering:
+    FR: resume/Data_Engineering_FR.pdf
+    EN: resume/Data_Engineering_EN.pdf
+  data_science_ai:
+    FR: resume/Data_Science_AI_FR.pdf
+    EN: resume/Data_Science_AI_EN.pdf
+  bi_anaplan:
+    FR: resume/BI_Anaplan_FR.pdf
+    EN: resume/BI_Anaplan_EN.pdf
+  default: resume/Data_Engineering_FR.pdf

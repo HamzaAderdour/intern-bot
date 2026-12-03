@@ -1,0 +1,24 @@
+# Local credentials and tokens
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret_*.json
+*token*.json
+.local/
+
+# Personal data, documents, and manual leads
+my_background.txt
+profile.json
+resume
+resumes
+output/
+manual_urls.txt
+manual_descriptions.yaml
+*.[pP][dD][fF]
+
+# Local runtimes and OS files
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

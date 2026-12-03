@@ -1,0 +1,1 @@
+"""Local internship application assistant."""
